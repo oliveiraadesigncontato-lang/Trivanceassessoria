@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivance Assessoria | Inteligência Tributária e Recuperação Financeira</title>
+    <meta name="description" content="Trivance Assessoria — Recuperamos valores que sua empresa pode estar perdendo todos os meses em impostos. Inteligência tributária com segurança jurídica.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Logo Intro Animation -->
+    <div class="logo-intro" id="logoIntro">
+        <span class="intro-text">TRIVANCE</span>
+        <span class="intro-sub">ASSESSORIA</span>
+        <div class="intro-line"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">TRIVANCE</span>
+                <span class="logo-sub">ASSESSORIA</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#solucoes">Serviços</a></li>
+                <li><a href="#metodologia">Metodologia</a></li>
+                <li><a href="#resultados">Resultados</a></li>
+                <li><a href="#diferencial">Diferencial</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="#contato" class="nav-cta">Fale Conosco</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO — Split: texto esquerda + form direita -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <div class="hero-badge">Inteligência Tributária Estratégica</div>
+                <h1>Recuperamos valores que sua empresa pode estar perdendo todos os meses em impostos.</h1>
+                <p>Através de inteligência tributária, auditoria fiscal e tecnologia, identificamos oportunidades legais de recuperação e redução tributária com segurança jurídica e foco em resultado financeiro.</p>
+            </div>
+            <div class="hero-form-card" id="contato">
+                <h3>Solicitar Diagnóstico Tributário</h3>
+                <p class="form-intro">Preencha os dados e nossa equipe retorna em até 48h.</p>
+                <form id="contatoForm">
+                    <div class="form-group">
+                        <input type="text" name="nome" required placeholder="Nome completo">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="empresa" required placeholder="Nome da empresa">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" required placeholder="E-mail corporativo">
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefone" name="telefone" required placeholder="(00) 00000-0000">
+                    </div>
+                    <div class="form-group">
+                        <select name="faturamento" required>
+                            <option value="" disabled selected>Faturamento mensal</option>
+                            <option value="100k-500k">R$ 100mil — R$ 500mil</option>
+                            <option value="500k-1m">R$ 500mil — R$ 1M</option>
+                            <option value="1m-5m">R$ 1M — R$ 5M</option>
+                            <option value="5m-10m">R$ 5M — R$ 10M</option>
+                            <option value="10m+">Acima de R$ 10M</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Fale agora com um especialista</button>
+                    <p class="form-disclaimer">Suas informações são confidenciais e protegidas.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUÇÕES — Cards de serviço -->
+    <section class="section-light" id="solucoes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Serviços</span>
+                <h2>Conheça as nossas soluções</h2>
+                <p>Cada serviço é desenhado para gerar impacto direto no caixa da sua empresa com segurança jurídica total.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="service-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                    </div>
+                    <h3>Recuperação de Créditos Tributários</h3>
+                    <p>Identificamos e recuperamos valores pagos indevidamente nos últimos 5 anos. PIS, COFINS, ICMS, IRPJ, CSLL.</p>
+                    <ul>
+                        <li>Análise retroativa completa</li>
+                        <li>Recuperação administrativa e judicial</li>
+                        <li>Compensação e restituição</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                    </div>
+                    <h3>Planejamento Tributário Estratégico</h3>
+                    <p>Reestruturamos a carga fiscal da sua empresa de forma legal e segura. Redução real de impostos com blindagem jurídica.</p>
+                    <ul>
+                        <li>Elisão fiscal inteligente</li>
+                        <li>Reestruturação societária</li>
+                        <li>Regime tributário ideal</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Recuperação Financeira Empresarial</h3>
+                    <p>Reestruturamos dívidas fiscais e negociamos condições que devolvem fôlego ao seu negócio.</p>
+                    <ul>
+                        <li>Negociação de passivos fiscais</li>
+                        <li>Transação tributária</li>
+                        <li>Reestruturação de dívidas</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    </div>
+                    <h3>Consultoria Fiscal Preventiva</h3>
+                    <p>Monitoramento contínuo para que sua empresa nunca mais pague tributos indevidos.</p>
+                    <ul>
+                        <li>Auditoria fiscal periódica</li>
+                        <li>Compliance tributário</li>
+                        <li>Defesa em fiscalizações</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTORIDADE — Split texto + imagem -->
+    <section class="section-dark" id="autoridade">
+        <div class="container">
+            <div class="split-section">
+                <div class="split-text">
+                    <span class="section-tag">Oportunidade Fiscal</span>
+                    <h2>Sua empresa pode estar pagando mais impostos do que deveria.</h2>
+                    <p>A maioria das empresas brasileiras possui créditos tributários não recuperados, enquadramentos incorretos ou oportunidades fiscais ignoradas por anos. Nosso trabalho é transformar complexidade tributária em eficiência financeira.</p>
+                    <a href="#contato" class="btn btn-primary">Descobrir oportunidades fiscais</a>
+                </div>
+                <div class="split-image">
+                    <img src="assets/foto-autoridade.jpg" alt="Trivance — Autoridade tributária">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POSICIONAMENTO — Split invertido -->
+    <section class="section-light">
+        <div class="container">
+            <div class="split-section reverse">
+                <div class="split-text">
+                    <span class="section-tag">Posicionamento</span>
+                    <h2>Não somos apenas uma consultoria tributária. Somos inteligência estratégica aplicada ao lucro da sua empresa.</h2>
+                    <p>Unimos especialistas tributários, tecnologia e metodologia própria para analisar operações empresariais de forma profunda, estratégica e altamente precisa.</p>
+                    <a href="#contato" class="btn btn-dark">Falar com um especialista</a>
+                </div>
+                <div class="split-image">
+                    <img src="assets/foto-posicionamento.jpg" alt="Trivance — Estratégia tributária">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METODOLOGIA — Etapas -->
+    <section class="section-dark" id="metodologia">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Metodologia</span>
+                <h2>Como funciona nossa metodologia</h2>
+                <p>Da análise inicial até a recuperação dos valores, cada etapa é conduzida com máxima segurança técnica e jurídica.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3>Diagnóstico Fiscal</h3>
+                    <p>Analisamos documentos, operações e tributos pagos pela empresa.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3>Auditoria Tributária</h3>
+                    <p>Identificamos créditos, inconsistências e oportunidades legais.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3>Validação Jurídica</h3>
+                    <p>Toda recuperação passa por análise técnica especializada.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <h3>Recuperação Financeira</h3>
+                    <p>Executamos o processo de compensação ou restituição tributária.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTADOS — Prova social com números -->
+    <section class="section-light" id="resultados">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Resultados</span>
+                <h2>Os resultados que levamos para nossos clientes</h2>
+                <p>Empresas inteligentes não aceitam pagar impostos além do necessário. Organizações estratégicas tratam eficiência tributária como vantagem competitiva.</p>
+            </div>
+            <div class="results-grid">
+                <div class="result-card">
+                    <span class="result-value">R$ 47M+</span>
+                    <span class="result-label">Recuperados em créditos tributários</span>
+                </div>
+                <div class="result-card">
+                    <span class="result-value">200+</span>
+                    <span class="result-label">Empresas atendidas em todo o Brasil</span>
+                </div>
+                <div class="result-card">
+                    <span class="result-value">98%</span>
+                    <span class="result-label">Taxa de êxito nos processos</span>
+                </div>
+                <div class="result-card">
+                    <span class="result-value">5 anos</span>
+                    <span class="result-label">De créditos retroativos analisados</span>
+                </div>
+            </div>
+            <div class="section-cta-center">
+                <a href="#contato" class="btn btn-dark">Transformar impostos em oportunidade</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFERENCIAL — Comparativo -->
+    <section class="section-dark" id="diferencial">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Diferencial</span>
+                <h2>Tecnologia, estratégia e precisão tributária em uma única operação</h2>
+                <p>Nossa estrutura combina análise humana especializada com processos inteligentes para entregar velocidade, precisão e escalabilidade.</p>
+            </div>
+            <div class="comparison-grid">
+                <div class="comparison-card others">
+                    <h4>Consultorias tradicionais</h4>
+                    <ul>
+                        <li>Análise genérica e superficial</li>
+                        <li>Processos manuais e lentos</li>
+                        <li>Sem garantia de resultado</li>
+                        <li>Atendimento massificado</li>
+                    </ul>
+                </div>
+                <div class="comparison-card ours">
+                    <div class="comparison-badge">Trivance</div>
+                    <h4>O que nós oferecemos</h4>
+                    <ul>
+                        <li>Auditoria fiscal aprofundada e personalizada</li>
+                        <li>Tecnologia + metodologia própria</li>
+                        <li>Segurança jurídica em cada operação</li>
+                        <li>Atendimento exclusivo e limitado</li>
+                        <li>Foco em resultado financeiro mensurável</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEGURANÇA -->
+    <section class="section-light">
+        <div class="container">
+            <div class="split-section">
+                <div class="split-text">
+                    <span class="section-tag">Segurança</span>
+                    <h2>Recuperação tributária com responsabilidade técnica e respaldo jurídico.</h2>
+                    <p>Todos os processos seguem critérios legais, validações técnicas e metodologias seguras para garantir conformidade e tranquilidade para sua empresa.</p>
+                    <a href="#contato" class="btn btn-dark">Agendar reunião estratégica</a>
+                </div>
+                <div class="split-image">
+                    <img src="assets/foto-seguranca.jpg" alt="Trivance — Segurança jurídica">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section class="section-light" id="sobre">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Sobre Nós</span>
+                <h2>Quem está por trás da Trivance</h2>
+                <p>Nascemos da convicção de que empresas brasileiras merecem pagar apenas o que é justo — e nenhum centavo a mais.</p>
+            </div>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <p>A <strong>Trivance Assessoria</strong> é uma empresa especializada em inteligência tributária, recuperação de créditos fiscais e planejamento estratégico para empresas que buscam eficiência financeira real.</p>
+                    <p>Reunimos profissionais com experiência em direito tributário, contabilidade estratégica e tecnologia aplicada à gestão fiscal. Nossa equipe atua de forma multidisciplinar para identificar oportunidades que passam despercebidas por consultorias tradicionais.</p>
+                    <p>Acreditamos que a complexidade do sistema tributário brasileiro não deve ser um obstáculo — deve ser uma vantagem competitiva para quem sabe navegar com inteligência e segurança jurídica.</p>
+                </div>
+                <div class="sobre-valores">
+                    <div class="valor-item">
+                        <h4>Missão</h4>
+                        <p>Devolver às empresas o que é delas por direito, com segurança, transparência e resultado mensurável.</p>
+                    </div>
+                    <div class="valor-item">
+                        <h4>Visão</h4>
+                        <p>Ser referência nacional em inteligência tributária, reconhecida pela excelência técnica e pelo impacto financeiro gerado aos nossos clientes.</p>
+                    </div>
+                    <div class="valor-item">
+                        <h4>Valores</h4>
+                        <p>Ética absoluta. Resultado acima de promessas. Transparência em cada etapa. Compromisso com a legalidade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-dark" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2>Alguma dúvida sobre nossos serviços?</h2>
+                <p>Encontre as respostas aqui.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">Quanto tempo leva para recuperar créditos tributários?</button>
+                    <div class="faq-answer">
+                        <p>O prazo varia conforme a complexidade da operação. Em média, o diagnóstico inicial é concluído em até 15 dias úteis, e a recuperação administrativa pode levar de 60 a 120 dias. Processos judiciais têm prazos variáveis conforme o tribunal.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Existe risco na recuperação de créditos?</button>
+                    <div class="faq-answer">
+                        <p>Não. Toda operação é respaldada por análise técnica e jurídica rigorosa. Trabalhamos exclusivamente dentro da legalidade, utilizando mecanismos previstos na legislação tributária brasileira.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Qual o investimento para contratar a Trivance?</button>
+                    <div class="faq-answer">
+                        <p>Nosso modelo é baseado em êxito — você só paga quando há resultado comprovado. O diagnóstico inicial é gratuito e sem compromisso.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Quais tipos de empresa podem se beneficiar?</button>
+                    <div class="faq-answer">
+                        <p>Empresas de todos os segmentos com faturamento acima de R$100mil/mês. Quanto maior a operação, maior o potencial de recuperação. Atendemos indústria, comércio, serviços e agronegócio.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">A Trivance atende em todo o Brasil?</button>
+                    <div class="faq-answer">
+                        <p>Sim. Nosso atendimento é presencial e remoto, com capacidade de atender empresas em qualquer estado brasileiro.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section-cta-final">
+        <div class="container cta-final-content">
+            <h2>Descubra quanto sua empresa pode recuperar.</h2>
+            <p>Solicite uma análise tributária estratégica e identifique oportunidades que podem estar invisíveis dentro da sua operação fiscal.</p>
+            <a href="#contato" class="btn btn-primary btn-lg">Solicitar Diagnóstico Gratuito</a>
+            <span class="cta-note">Sem compromisso. Sem custo. Apenas clareza.</span>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">TRIVANCE</span>
+                    <span class="logo-sub">ASSESSORIA</span>
+                    <p>Inteligência tributária e recuperação financeira para empresas que exigem excelência.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navegação</h4>
+                    <a href="#solucoes">Serviços</a>
+                    <a href="#metodologia">Metodologia</a>
+                    <a href="#resultados">Resultados</a>
+                    <a href="#diferencial">Diferencial</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <p>(00) 00000-0000</p>
+                    <p>contato@trivance.com.br</p>
+                    <p>Atendimento em todo o Brasil</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Trivance Assessoria. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
